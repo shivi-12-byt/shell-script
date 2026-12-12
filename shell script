@@ -1,0 +1,28 @@
+*echo :- echo command is used to print/dispaly text, variables or command output on the terminal
+syntax:   echo "text"
+ex:  vim 1.sh,  #!bin/bash/,  echo "hello veryone",   
+     
+*variables:- it is like box where you store values (number,text)
+syntax:    variables_name=values        ex: name="seema"
+ex: vim 2.sh,  #!/bin/bash/,    name"seema"age=24,    echo "Name: $name  ans age is:  $age"
+
+*constant variables:-  once you defined a variables and dont want to change it untill end of the script use readonly tag.
+syntax:     readonly variable_nm=value    ex: readonly pi=3.14  
+
+*comments:- use # for single line comment
+            use << for multi line comment
+ suntax:    #_______
+            << comments 
+            ____
+            tag"
+
+*Arguments passing:- when you run a shell script, you can pass values from the command line. these values are called arguments
+syntax:    echo "Script Nme: $0",  echo "Frist Argumet: $1",  echo "Second Argument: $@",  echo "All argument$@,  
+
+*special variables for arguments: $0=script name,  $1=frist arguments,  $2=second arguments, $3= third arguments......
+                                  $@=all arguments,  $#=nymber of arguments   
+                                  { why need to pass argument:- to keep script more user frindly}
+
+                                  
+
+
