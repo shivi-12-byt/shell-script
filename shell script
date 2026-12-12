@@ -21,7 +21,7 @@ syntax:    echo "Script Nme: $0",  echo "Frist Argumet: $1",  echo "Second Argum
 
 *special variables for arguments: $0=script name,  $1=frist arguments,  $2=second arguments, $3= third arguments......
                                   $@=all arguments,  $#=nymber of arguments   
-                                  { why need to pass argument:- to keep script more user frindly}
+                                  { why need to pass argument:- to keep script more user frindly} 
 
                                   
 
