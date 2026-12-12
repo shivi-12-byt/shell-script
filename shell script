@@ -23,6 +23,32 @@ syntax:    echo "Script Nme: $0",  echo "Frist Argumet: $1",  echo "Second Argum
                                   $@=all arguments,  $#=nymber of arguments   
                                   { why need to pass argument:- to keep script more user frindly} 
 
+*how to read and write a file in shell script.
+--->read      
+syntax:  echo "Enter file name:"
+         read filename
+         filecontent=$(cat $filename)
+         echo "your fule contents:"
+         echo "$filecontent"   8.sh, ls, file name 
+
+---> writin a file
+> =this opreter redirects the output of a command to a file, creating a file if doesnt exist or overwriting its contents if it does.
+ex: echo "comment">file.txt, 9.sh, ls, file name
+
+>> =for append text
+    appending the new contents to the end of the file without deleting existing content.
+the file is creted if it doesnt exist
+ex:  echo "comments">>file.txt  
+
+*vim 10.sh   echo "enter the file name:"
+             read filename
+             echo "what do you want to add in $filename file:"
+             read data
+             echo "$data"  >>$filename
+
+
+         
+
                                   
 
 
