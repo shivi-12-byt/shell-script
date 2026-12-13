@@ -46,6 +46,37 @@ ex:  echo "comments">>file.txt
              read data
              echo "$data"  >>$filename
 
+*grep command:- search for text
+              - stand for global regular expression print
+              - grep is used to find lines that match a patten
+synta:  grep "pattern" <file name>
+
+*awk command:- pattern scaning and processing 
+             - named after its creators: Aho, weinberger, Kernighan
+             -  aws used for analyzin and reporting text, especially coloun in structure text CSV or logs
+syntax:   awk'{action}' <file name>
+ex:       aws '{print $1, $3}' /var/log/logfile.log (it will print 1st and 3rd column of each line of file)
+
+*sed:- stream editor
+     - sed is used to edit text in a stream or file like find and replace, delete lines etc
+syntax:  sed 'command' <file name>
+ex:      sed 's/old_word/new_word/g' logfile (replace all occurrences of "old" to "new")
+
+*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
          
 
