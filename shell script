@@ -62,13 +62,60 @@ ex:       aws '{print $1, $3}' /var/log/logfile.log (it will print 1st and 3rd c
 syntax:  sed 'command' <file name>
 ex:      sed 's/old_word/new_word/g' logfile (replace all occurrences of "old" to "new")
 
-*
+*Conditional statement:- if- conditional statemnt are used for decision making abd control flow based on whether certain conditional are true or false
+                syntax:- if [[conditional ]]
+                         then
+                               #commands to execute if conditional is true.
+                         fi
+
+common conditional and operators:- -eq = equal to
+                                   -ne = not equal to
+                                   -gt = grater than
+                                   -ge = grater than equal to
+                                   -if = less than
+                                   -le = less then equal to
+                       -if-else:- is used in programming to make decisions.
+                                  {If the condition is true, one block of code runs.
+                                  Else (if the condition is false), another block of code runs.}
+                        syntax:-  if [[conditional]]
+                                  then
+                                       #command if true
+                                  else 
+                                       #command if false
+                                  fi
+                      -if-elif -else:-is used in programming to check multiple conditions and make decisions.
+                                      {If: Checks the first condition.
+                                       Elif: Checks another condition if the first is false.
+                                       Else: Runs when all conditions are false.}
+                        syntax:-   if [[conditional]]                                   LOGICAL OPERATORS:-
+                                   then                                                  1.Logical And 
+                                       #command is true                                    condition 1 && condition 2 if both condition are true then true or false
+                                   elif [[conditional]]                                  2.Logical Or
+                                        #command is true                                   condition1 || conditional2 if any of the conditiona is true then true
+                                   else                                                 STRING COMARISON OPERATORS:-
+                                        #command is false                                1.   =  :equal to 
+                                                                                         2.   != :not equal to
+                                                                                         3.   -z :true if string is empty
+                                                                                         4.   -n :true if string is not empty
 
 
 
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+    
 
 
 
