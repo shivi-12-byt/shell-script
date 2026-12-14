@@ -99,11 +99,19 @@ common conditional and operators:- -eq = equal to
                                                                                          4.   -n :true if string is not empty
 
 
+Loop:- we used loops to execute a block of commands repeatedly until a specified condition is met.
+ex:-   for, while, untill,
+For loop:- this loop iterates over a list of items (use case:- 1.working with file 2. creating multiple users or dir)
+syntax:- for i in 1 2 3 4 
+         do
+            echo "Number is $!"
+         done
 
-
-
-
-
+While Loop:- runs as long as the condition is true.
+syntax:-  while [[condition]]
+          do
+             #comments
+          done
 
 
 
