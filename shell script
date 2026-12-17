@@ -140,6 +140,46 @@ set-e:- it will exist on error
       - this tell the script to immediatly exit if any comamnd fails
       - it prevent the script from continuing in on error state.
 
+*creating interactive menus using select case statement
+1. select statement:- the select command in shell scripting is used to create menus from which user can chose.
+suntax:-
+          select variables in list
+          do
+               commands
+          done
+
+          ps3:(promot string)
+- it will displayed when using the select comamnd
+2.  -case statement:- case is also control srtucture just like switch statement in other language.
+    -used for pattern matching and branching logic
+    -based on selected value case executes matching code block.
+syntax:-
+          case <word> in
+          pattern 1)
+                    command
+
+          ;;
+          |
+          |
+          *)
+                 default commands
+          ;;
+          esac
+gere
+<word>=value you are testing
+pattern 1,2 = are amtching patterns
+;; = end of case
+*=default case
+esac = is case spelled backwork it ends the case block
+
+
+
+
+
+
+
+
+
 
 
 
