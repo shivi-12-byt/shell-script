@@ -112,7 +112,13 @@ syntax:-  while [[condition]]
           do
              #comments
           done
+*Break and Continue:- in shell scripting the break and continue are used to control the flow of execution within loop.
+1.Break:- break immeduatly terminates the entire loop in which it is executed.
+        - execution then start at the comamnd immediately following the loop.
+2.Continue:- continue statement is used to skip the current iteration of loop and move the next iteration
+        ex:- skipping even number.
 
+*FUNCTION IN SHELL:-
 
 
 
